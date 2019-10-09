@@ -1,5 +1,15 @@
-### Poses
+## Poses
+Standing
+
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_standing.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_standing.png" width="300" height="300" />
 
+Sitting
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_sitting.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_sitting.png" width="300" height="300" />
+
+Side
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_side.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_side.png" width="300" height="300" />
+
+
+
