@@ -1,1 +1,1 @@
-Welcome to the Casual wiki!
+Hexagone Files
