@@ -13,7 +13,9 @@
   * [Technical Descriptions](https://github.com/ssitero/Casual/wiki/Design-Document#technical-descriptions)
 
 * [Art](https://github.com/ssitero/Casual/wiki/Art)
-
+  * [Poses](https://github.com/ssitero/Casual/wiki/Art#poses)
+  * [Background](https://github.com/ssitero/Casual/wiki/Art#background)
+  * [U.I.](https://github.com/ssitero/Casual/wiki/Art#ui)
 * [Concept Art](https://github.com/ssitero/Casual/wiki/Concept-Art)
 
 * [Time Sheet](https://github.com/ssitero/Casual/wiki/Time-Sheet)
