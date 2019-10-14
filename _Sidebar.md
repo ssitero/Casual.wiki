@@ -1,6 +1,6 @@
 # Table of Context
 
-* [Design Document ](https://github.com/ssitero/Casual/wiki/Design-Plan)
+* [Design Document ](https://github.com/ssitero/Casual/wiki/Design-Document)
 
 * [Art](https://github.com/ssitero/Casual/wiki/Art)
 
