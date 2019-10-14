@@ -25,6 +25,27 @@ Street
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/BG_Street.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/BG_Street.png" width="500" height="300" />
 
+## UI
+
+Play button
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/button_play.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/button_play.png" width="200" height="100" />
+
+Quit
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/button_quit.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/button_quit.png" width="200" height="100" />
+
+Setting
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/button_settings.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/button_settings.png" width="200" height="100" />
+
+Detail Setting
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" width="300" height="500" />
+
+
+
+
 
 
 
