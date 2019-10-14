@@ -20,5 +20,9 @@ Background
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/5.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/5.png" width="300" height="300" />
 
+Clothing
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/7.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/7.png" width="300" height="300" />
+
 
 
