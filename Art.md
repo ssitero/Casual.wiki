@@ -1,4 +1,4 @@
-## Poses
+# Poses
 Standing
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_standing.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_standing.png" width="300" height="300" />
@@ -11,7 +11,7 @@ Side
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_side.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_sprite_side.png" width="300" height="300" />
 
-## Background 
+# Background 
 
 Field
 
@@ -25,7 +25,7 @@ Street
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/BG_Street.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/BG_Street.png" width="500" height="300" />
 
-## UI
+# UI
 
 Play button
 
