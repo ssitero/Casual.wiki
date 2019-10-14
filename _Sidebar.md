@@ -1,4 +1,5 @@
 # Table of Context
+[Home](https://github.com/ssitero/Casual/wiki)
 
 * [Design Document ](https://github.com/ssitero/Casual/wiki/Design-Document)
   * [Summary](https://github.com/ssitero/Casual/wiki/Design-Document#project-description)
