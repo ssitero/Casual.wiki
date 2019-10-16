@@ -58,3 +58,17 @@ Detail Setting
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/sweatband.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/sweatband.png" width="200" height="200" />
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/watermelon.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/watermelon.png" width="200" height="200" />
+
+## Necklace
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/collar.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/collar.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/medal.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/medal.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20gems.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20gems.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/scarf.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/scarf.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/spiked%20collar.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/spiked%20collar.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/tie.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/tie.png" width="200" height="200" />
