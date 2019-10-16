@@ -14,6 +14,6 @@ Any and all team members reserve the right to file complaint with the Professor 
 
 3. If you make excuses to not do equal work without actual concrete physical proof
 * You cannot cite mental illness as an excuse for not completing your work
-* * We are all depressed and we all have our own lives and our own problems. The best we can do is spare some sympathy but you have to get your work done.
+  * We are all depressed and we all have our own lives and our own problems. The best we can do is spare some sympathy but you have to get your work done.
 
 Remember: You are on a team. You work not only for yourself, but also for the others. We are here to support one another, and you are expected to carry your own responsibilities. 
