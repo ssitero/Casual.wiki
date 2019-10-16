@@ -17,6 +17,11 @@
   * [Poses](https://github.com/ssitero/Casual/wiki/Art#poses)
   * [Background](https://github.com/ssitero/Casual/wiki/Art#background)
   * [U.I.](https://github.com/ssitero/Casual/wiki/Art#ui)
+  * [Clothing](https://github.com/ssitero/Casual/wiki/Art#clothing)
+    * [Hats](https://github.com/ssitero/Casual/wiki/Art#hats)
+    * [Necklace](https://github.com/ssitero/Casual/wiki/Art#necklace)
+    * [Torso](https://github.com/ssitero/Casual/wiki/Art#torso)
+    * [Socks](https://github.com/ssitero/Casual/wiki/Art#socks)
 * [Concept Art](https://github.com/ssitero/Casual/wiki/Concept-Art)
 
 * [Time Sheet](https://github.com/ssitero/Casual/wiki/Time-Sheet)
