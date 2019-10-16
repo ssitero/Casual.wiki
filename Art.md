@@ -72,3 +72,17 @@ Detail Setting
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/spiked%20collar.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/spiked%20collar.png" width="200" height="200" />
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/tie.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/tie.png" width="200" height="200" />
+
+## Torso
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/collared%20shirt.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/collared%20shirt.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/cowboy%20vest.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/cowboy%20vest.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/frilly%20shirt.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/frilly%20shirt.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/hoodie.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/hoodie.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/long%20sleeve.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/long%20sleeve.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt.png" width="200" height="200" />
