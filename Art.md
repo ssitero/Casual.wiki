@@ -27,6 +27,14 @@ Street
 
 # UI
 
+Icon
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_icon.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_icon.png" width="100" height="100" />
+
+Logo
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_logo.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/chubb_logo.png" width="300" height="300" />
+
 Play button
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/button_play.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/button_play.png" width="200" height="100" />
@@ -42,6 +50,7 @@ Setting
 Detail Setting
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" width="300" height="500" />
+
 
 # Clothing
 
