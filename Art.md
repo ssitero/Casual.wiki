@@ -43,9 +43,18 @@ Detail Setting
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" width="300" height="500" />
 
+# Clothing
 
+## Hats
 
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/cap.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/cap.png" width="200" height="200" />
 
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/cowboy.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/cowboy.png" width="200" height="200" />
 
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/headband.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/headband.png" width="200" height="200" />
 
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/sunglasses.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/sunglasses.png" width="200" height="200" />
 
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/sweatband.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/sweatband.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/watermelon.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/watermelon.png" width="200" height="200" />
