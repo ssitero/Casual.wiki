@@ -45,6 +45,7 @@ Detail Setting
 
 # Clothing
 
+
 ## Hats
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/cap.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/cap.png" width="200" height="200" />
@@ -86,3 +87,17 @@ Detail Setting
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/long%20sleeve.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/long%20sleeve.png" width="200" height="200" />
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt.png" width="200" height="200" />
+
+## Socks
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/blue%20socks%20long.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/blue%20socks%20long.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/green%20socks%20long.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/green%20socks%20long.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/pink%20socks%20long.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/pink%20socks%20long.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/purple%20socks%20short.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/purple%20socks%20short.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20socks%20short.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20socks%20short.png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/yellow%20socks%20short.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/yellow%20socks%20short.png" width="200" height="200" />
