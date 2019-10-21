@@ -27,7 +27,31 @@ Chubb is a 7 year old Toy Maltese. He has tons of energy, loves to play, and is 
 
 ## Items
 ### Clothing
-Dress Chubb up in an assortment of various coats, tops, pants, skirts, socks, shoes, hats, and accessories.
+Dress Chubb up in an assortment of various hats, tops, socks, shoes, hats, and accessories.
+
+
+5 main clothing categories.
+
+
+Only 1 item / category can be worn at a time, thus socks and shoes being separate slots.
+
+* Head
+  * Hats
+  * Hair pins
+  * Glasses
+  * Face accessories
+* Neck / Outer
+  * Collar
+  * Scarves
+  * Backpacks
+* Torso
+  * Tops
+  * Shirts
+  * Coats
+* Feet
+  * Socks
+  * Shoes
+
 
 ## Progression
 ### Upgrades
