@@ -55,40 +55,44 @@ Only 1 item / category can be worn at a time, thus socks and shoes being separat
 
 ## Progression
 ### Upgrades
-Unlock new items, dress-up prompts and log-in bonuses? In-game economy to buy new items to accessorize chubbs.
+* Unlock new items
+* Dress-up prompts
+* Log-in bonuses
+* In-game economy to buy new items to accessorize Chubb
 
 ## Art Style
 ### Concept of art
-Cartoony
-2D
-Vibrant
-Colorful
+* Cartoony
+* 2D
+* Vibrant
+* Colorful
+* Pastel / Primary colors
 
 ## Music & Sound
 ### Music
-All music will be made from scratch
+All music will be made from scratch using GarageBand
 
 ### Sound FX
 All sound fx will be made from scratch / recordings of Chubb
 
 ## Technical Descriptions
 ### Tech Used
-GarageBand
-Unity
-Photoshop 
-Maya
-ZBrush
-Illustrator
-MudBox
+* GarageBand
+* Unity
+* Photoshop 
+* Maya
+* ZBrush
+* Illustrator
+* MudBox
 
 ### Platforms
-Android
-iOS
+* Android
+* iOS
 
 ### Controls
-Dragging
-Tapping
-Pinching 
-Pulling
+* Dragging
+* Tapping
+* Pinching 
+* Pulling
 
 [Link for Doc](https://docs.google.com/document/d/1pPSjG5CWsVAykuKiwOyC9aAsBaZqjknV0ny9-NzbZpg/edit?usp=sharing)
