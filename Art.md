@@ -51,6 +51,10 @@ Detail Setting
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_settingsTXT.png" width="300" height="500" />
 
+Pause Menu
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_pause.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/UI_pause.png" width="700" height="500" />
+
 
 # Clothing
 
@@ -97,6 +101,10 @@ Detail Setting
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt.png" width="200" height="200" />
 
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/long%20sleeve%20(1).png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/long%20sleeve%20(1).png" width="200" height="200" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt%20(1).png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/patterned%20shirt%20(1).png" width="200" height="200" />
+
 ## Socks
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/blue%20socks%20long.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/blue%20socks%20long.png" width="200" height="100" />
@@ -110,3 +118,22 @@ Detail Setting
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20socks%20short.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20socks%20short.png" width="200" height="100" />
 
 <img src="https://github.com/dartbrandon/Casual/blob/Brandon/yellow%20socks%20short.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/yellow%20socks%20short.png" width="200" height="100" />
+
+## Shoes
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/cowboy%20(1).png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/cowboy%20(1).png" width="200" height="100" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/edgy%20boots.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/edgy%20boots.png" width="200" height="100" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/mary%20janes.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/mary%20janes.png" width="200" height="100" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20flats.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/red%20flats.png" width="200" height="100" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/slides.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/slides.png" width="200" height="100" />
+
+<img src="https://github.com/dartbrandon/Casual/blob/Brandon/sneakers.png" data-canonical-src="https://github.com/dartbrandon/Casual/blob/Brandon/sneakers.png" width="200" height="100" />
+
+
+
+
+
