@@ -22,6 +22,7 @@
     * [Necklace](https://github.com/ssitero/Casual/wiki/Art#necklace)
     * [Torso](https://github.com/ssitero/Casual/wiki/Art#torso)
     * [Socks](https://github.com/ssitero/Casual/wiki/Art#socks)
+    * [Shoes](https://github.com/ssitero/Casual/wiki/Art#shoes)
 * [Concept Art](https://github.com/ssitero/Casual/wiki/Concept-Art)
 
 * [Time Sheet](https://github.com/ssitero/Casual/wiki/Time-Sheet)
