@@ -27,4 +27,6 @@
 
 * [Time Sheet](https://github.com/ssitero/Casual/wiki/Time-Sheet)
 
+* [Integration History](https://github.com/ssitero/Casual/wiki/Integration-History)
+
 * [Contract](https://github.com/ssitero/Casual/wiki/Contract)
